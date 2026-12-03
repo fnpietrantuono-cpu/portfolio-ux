@@ -547,4 +547,162 @@ img {
 
   .mobile-menu-toggle span {
     width: 14px;
-    height: 1
+    height: 1px;
+    background: #ffffff;
+  }
+
+  .mobile-nav-panel {
+    top: 45px;
+  }
+
+  .hero {
+    height: auto;
+    min-height: 0;
+  }
+
+  .hero-inner,
+  .project-grid,
+  .specialty,
+  .contact-inner {
+    display: flex;
+    grid-template-columns: none;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .hero-inner {
+    height: auto;
+    min-height: 0;
+    margin: 72px 0 0;
+    padding: 48px 20px 0;
+    align-items: center;
+  }
+
+  .hero-copy {
+    position: static;
+    width: 100%;
+    margin: 0;
+    transform: none;
+  }
+
+  .hero-eyebrow {
+    font-size: 15px;
+    text-align: center;
+    transform: none;
+  }
+
+  .hero-title {
+    margin: 0;
+    font-size: 30px;
+    text-align: center;
+    transform: none;
+  }
+
+  .hero-subtitle {
+    margin: 4px 0 24px;
+    font-size: 28px;
+    text-align: center;
+    transform: none;
+  }
+
+  .hero-actions,
+  .button-row {
+    display: flex;
+    width: 100%;
+    margin: 0;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 12px;
+    transform: none;
+  }
+
+  .hero .button,
+  .contact-copy .button {
+    width: auto;
+    max-width: 100%;
+    min-width: 190px;
+  }
+
+  .profile,
+  .project-card .project-image img {
+    position: static;
+    width: 80%;
+    min-width: 0;
+    max-width: 280px;
+    height: auto;
+    margin: 16px auto 0;
+    object-fit: contain;
+    transform: none;
+  }
+
+  .profile {
+    align-self: center;
+  }
+
+  .project-card .project-image {
+    display: flex;
+    height: auto;
+    justify-content: center;
+    overflow: visible;
+  }
+
+  .work-section,
+  .specialties-section,
+  .contact-section {
+    min-height: 0;
+    padding: 40px 0;
+  }
+
+  .section-title,
+  .section-title em {
+    overflow: visible;
+    margin-left: 0;
+    font-size: 24px;
+    line-height: 1.2;
+  }
+
+  .project-grid {
+    margin-top: 24px;
+  }
+
+  .project-card {
+    width: 100%;
+  }
+
+  .project-card h3 {
+    font-size: 20px;
+  }
+
+  .project-description,
+  .specialty > p,
+  .contact-copy > p {
+    width: 100%;
+    height: auto;
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .specialties-list {
+    margin-top: 24px;
+    padding-left: 0;
+  }
+
+  .specialty {
+    padding: 24px 0;
+  }
+
+  .specialty-name {
+    width: 100%;
+    align-items: flex-start;
+  }
+
+  .specialty h3 {
+    font-size: 24px;
+  }
+
+  .contact-section .section-title,
+  .contact-section .section-title em {
+    margin-left: 0;
+  }
+}
