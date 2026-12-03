@@ -17,6 +17,10 @@ export const router = createBrowserRouter([
     Component: AsistenteIaCase,
   },
   {
+    path: "/webcampus",
+    Component: AsistenteIaCase,
+  },
+  {
     path: "*",
     Component: Home,
   },
