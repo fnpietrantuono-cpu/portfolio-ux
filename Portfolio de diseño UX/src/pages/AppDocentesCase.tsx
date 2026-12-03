@@ -5,6 +5,9 @@ import "../styles/almundo.css";
 
 const asset = (name: string) => encodeURI(`/assets/${name}`);
 
+// Imágenes finales que van al pie de la página (si la extensión no es .png, cambiala acá)
+const finalScreens = ["bloque1.png", "bloque2.png"];
+
 const caseCopy = {
   ES: {
     back: "← Volver a trabajos",
@@ -665,6 +668,30 @@ export default function AppDocentesCase() {
             </div>
           </div>
         ))}
+      </section>
+
+      {/* PANTALLAS FINALES: bloque1 y bloque2 */}
+      <section className="case-section case-container">
+        <div
+          style={{
+            display: "grid",
+            gap: "32px",
+            marginTop: "24px",
+          }}
+        >
+          {finalScreens.map((img) => (
+            <img
+              key={img}
+              src={asset(img)}
+              alt=""
+              style={{
+                width: "100%",
+                height: "auto",
+                display: "block",
+              }}
+            />
+          ))}
+        </div>
       </section>
 
       <footer className="case-navigation">
