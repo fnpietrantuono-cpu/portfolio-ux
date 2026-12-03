@@ -1,1 +1,179 @@
+.uade-page {
+  min-height: 100vh;
+  overflow-x: hidden;
+  background: #000000;
+  color: #ffffff;
+  font-family: "Schibsted Grotesk", sans-serif;
+}
 
+.uade-page .site-header {
+  width: min(1120px, calc(100% - 48px));
+}
+
+.uade-container {
+  width: min(1120px, calc(100% - 48px));
+  margin-inline: auto;
+}
+
+.uade-hero {
+  padding-top: 124px;
+  padding-bottom: 48px;
+}
+
+.uade-back {
+  display: inline-block;
+  margin-bottom: 40px;
+  color: #b3b3b3;
+  font-size: 14px;
+  transition: color 0.2s ease;
+}
+
+.uade-back:hover {
+  color: #c084fc;
+}
+
+.uade-kicker {
+  margin-bottom: 12px;
+  color: #b3b3b3;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.uade-hero-title {
+  color: #c084fc;
+  font-size: clamp(38px, 6vw, 72px);
+  font-weight: 700;
+  line-height: 0.98;
+  letter-spacing: -0.04em;
+}
+
+.uade-intro {
+  max-width: 680px;
+  margin-top: 24px;
+  color: #b3b3b3;
+  font-size: clamp(15px, 1.5vw, 18px);
+  line-height: 1.55;
+}
+
+.uade-hero-frame {
+  margin-top: 44px;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #f5f7fa;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+}
+
+.uade-hero-frame img,
+.uade-step-media img,
+.uade-chatgpt-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.uade-section {
+  padding: 72px 0;
+  border-top: 1px solid #1d1d22;
+}
+
+.uade-title-group {
+  margin-bottom: 32px;
+}
+
+.uade-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+  color: #c084fc;
+  font-size: clamp(14px, 1.3vw, 16px);
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.uade-line {
+  display: inline-block;
+  width: 28px;
+  height: 1.5px;
+  background: #c084fc;
+}
+
+.uade-heading {
+  margin: 0;
+  color: #ffffff;
+  font-size: clamp(24px, 2.8vw, 34px);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.uade-two-col {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  align-items: start;
+  gap: 48px;
+}
+
+.uade-two-col .uade-title-group {
+  margin-bottom: 0;
+}
+
+.uade-meta-list {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.uade-meta-item h3 {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+.uade-meta-item p {
+  margin-top: 8px;
+  color: #d4d4d8;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.uade-bullet-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.uade-bullet-list li {
+  position: relative;
+  padding-left: 22px;
+  color: #d4d4d8;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.uade-bullet-list li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #c084fc;
+  font-weight: 700;
+}
+
+.uade-steps {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+}
+
+.uade-step {
+  display: grid;
+  grid-template-columns:
