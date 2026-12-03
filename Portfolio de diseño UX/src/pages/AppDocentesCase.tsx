@@ -93,18 +93,21 @@ const caseCopy = {
         description:
           "Pantalla principal con el resumen del día, agenda y acceso directo a los cursos activos con horarios y aulas.",
         images: ["Home 2.png", "miscursos2 2.png"],
+        imageSide: "right",
       },
       {
         title: "Agenda semanal y control de horas",
         description:
           "Organización de clases y eventos por fecha junto al detalle de horas dictadas por materia y período.",
         images: ["Agenda 2.png", "mis_horas 2.png"],
+        imageSide: "left",
       },
       {
         title: "Gestión de comisiones y asistencia",
         description:
           "Vista del curso con accesos clave, seguimiento de asistencia y avisos en un flujo simple y directo.",
-        images: ["miscursos 4.png", "asistencia 2.png", "asistencia 3.png"],
+        images: ["asistencia.png"],
+        imageSide: "left",
       },
     ],
     nextCaseLabel: "Siguiente caso:",
@@ -197,18 +200,21 @@ const caseCopy = {
         description:
           "Main screen with daily overview, schedule, and direct access to active courses, times, and classrooms.",
         images: ["Home 2.png", "miscursos2 2.png"],
+        imageSide: "right",
       },
       {
         title: "Weekly schedule and teaching hours",
         description:
           "Daily and event schedule alongside teaching hours broken down by course and period.",
         images: ["Agenda 2.png", "mis_horas 2.png"],
+        imageSide: "left",
       },
       {
         title: "Course management and attendance",
         description:
           "Course detail with quick actions, attendance tracking, and updates in a clean mobile flow.",
-        images: ["miscursos 4.png", "asistencia 2.png", "asistencia 3.png"],
+        images: ["asistencia.png"],
+        imageSide: "left",
       },
     ],
     nextCaseLabel: "Next case:",
@@ -622,14 +628,21 @@ export default function AppDocentesCase() {
           <div
             className="case-copy-screens"
             key={block.title}
-            style={{ alignItems: "center", gap: "48px", marginTop: "48px" }}
+            style={{
+              display: "grid",
+              gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))",
+              alignItems: "center",
+              gap: "48px",
+              marginTop: "48px",
+            }}
           >
-            <div>
+            <div style={{ order: block.imageSide === "left" ? 2 : 1 }}>
               <h3>{block.title}</h3>
               <p>{block.description}</p>
             </div>
             <div
               style={{
+                order: block.imageSide === "left" ? 1 : 2,
                 display: "grid",
                 gridTemplateColumns: `repeat(${block.images.length}, minmax(0, 1fr))`,
                 gap: "16px",
