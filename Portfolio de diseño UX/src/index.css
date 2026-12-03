@@ -1,33 +1,12 @@
 @import url("https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap");
 @import "tailwindcss";
 
-@font-face {
-  font-family: "Instrument Sans:Bold";
-  src: url("https://static.figma.com/font/InstrumentSans_wdth_wght__1") format("woff2");
-  font-style: normal;
-  font-weight: 700;
-}
 
-@font-face {
-  font-family: "Instrument Sans:Medium";
-  src: url("https://static.figma.com/font/InstrumentSans_wdth_wght__1") format("woff2");
-  font-style: normal;
-  font-weight: 500;
-}
 
-@font-face {
-  font-family: "Instrument Sans:Regular";
-  src: url("https://static.figma.com/font/InstrumentSans_wdth_wght__1") format("woff2");
-  font-style: normal;
-  font-weight: 400;
-}
 
-@font-face {
-  font-family: "Instrument Sans:SemiBold";
-  src: url("https://static.figma.com/font/InstrumentSans_wdth_wght__1") format("woff2");
-  font-style: normal;
-  font-weight: 600;
-}
+
+
+
 
 @font-face {
   font-family: "Montserrat:SemiBold";
