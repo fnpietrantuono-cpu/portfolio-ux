@@ -407,4 +407,213 @@ export default function AppDocentesCase() {
       </section>
 
       <section className="case-section case-container">
-        <CaseTitle first={copy.personasTitle[0]} second={copy.personas
+        <CaseTitle first={copy.personasTitle[0]} second={copy.personasTitle[1]} />
+        <div style={{ display: "grid", gap: "40px", marginTop: "32px" }}>
+          {copy.personas.map((persona) => (
+            <article
+              key={persona.name}
+              style={{
+                display: "grid",
+                gridTemplateColumns: "240px 1fr",
+                gap: "32px",
+                alignItems: "start",
+              }}
+            >
+              <div
+                style={{
+                  backgroundColor: "rgba(192, 132, 252, 0.14)",
+                  borderRadius: "14px",
+                  padding: "20px",
+                }}
+              >
+                <img
+                  src={asset(persona.image)}
+                  alt={persona.name}
+                  style={{
+                    width: "88px",
+                    height: "88px",
+                    objectFit: "cover",
+                    borderRadius: "12px",
+                    marginBottom: "14px",
+                  }}
+                />
+                <h3 style={{ margin: "0 0 8px", fontSize: "22px" }}>{persona.name}</h3>
+                <p style={{ margin: "0 0 14px", fontSize: "14px", lineHeight: 1.45, color: "#f5f5f5" }}>
+                  {persona.quote}
+                </p>
+                <ul
+                  style={{
+                    margin: 0,
+                    paddingLeft: "16px",
+                    color: "#d4d4d4",
+                    fontSize: "13px",
+                    lineHeight: 1.5,
+                    display: "grid",
+                    gap: "8px",
+                  }}
+                >
+                  {persona.meta.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              </div>
+
+              <div style={{ display: "grid", gap: "20px", paddingTop: "8px" }}>
+                <div>
+                  <h4 style={{ margin: "0 0 8px", fontSize: "16px", color: "#c084fc" }}>
+                    {language === "ES" ? "Frustraciones" : "Frustrations"}
+                  </h4>
+                  <ul
+                    style={{
+                      margin: 0,
+                      paddingLeft: "18px",
+                      color: "#e5e5e5",
+                      fontSize: "14px",
+                      lineHeight: 1.55,
+                      display: "grid",
+                      gap: "4px",
+                    }}
+                  >
+                    {persona.frustrations.map((item) => (
+                      <li key={item}>{item}</li>
+                    ))}
+                  </ul>
+                </div>
+
+                <div>
+                  <h4 style={{ margin: "0 0 8px", fontSize: "16px", color: "#c084fc" }}>
+                    {language === "ES" ? "Objetivos" : "Goals"}
+                  </h4>
+                  <ul
+                    style={{
+                      margin: 0,
+                      paddingLeft: "18px",
+                      color: "#e5e5e5",
+                      fontSize: "14px",
+                      lineHeight: 1.55,
+                      display: "grid",
+                      gap: "4px",
+                    }}
+                  >
+                    {persona.goals.map((item) => (
+                      <li key={item}>{item}</li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="case-section case-container">
+        <CaseTitle first={copy.architectureTitle[0]} second={copy.architectureTitle[1]} />
+        <div style={{ marginTop: "28px" }}>
+          <img
+            src={asset(copy.architectureImage)}
+            alt={copy.architectureTitle[1]}
+            style={{
+              width: "100%",
+              maxHeight: "620px",
+              objectFit: "contain",
+              borderRadius: "12px",
+            }}
+          />
+        </div>
+      </section>
+
+      <section
+        className="case-section"
+        style={{
+          width: "100%",
+          maxWidth: "1440px",
+          margin: "0 auto",
+          paddingLeft: "48px",
+          paddingRight: "48px",
+        }}
+      >
+        <div
+          style={{
+            display: "grid",
+            gridTemplateColumns: "210px minmax(0, 1fr)",
+            gap: "32px",
+            alignItems: "center",
+          }}
+        >
+          <CaseTitle first={copy.wireframesTitle[0]} second={copy.wireframesTitle[1]} />
+          <div
+            style={{
+              display: "grid",
+              gridTemplateColumns: "repeat(4, minmax(0, 1fr))",
+              gap: "20px",
+              alignItems: "center",
+            }}
+          >
+            {copy.wireframes.map((img) => (
+              <img
+                key={img}
+                src={asset(img)}
+                alt=""
+                style={{
+                  width: "100%",
+                  height: "auto",
+                  maxHeight: "680px",
+                  objectFit: "contain",
+                  borderRadius: "12px",
+                  display: "block",
+                }}
+              />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="case-section case-container">
+        <CaseTitle first={copy.solutionsTitle[0]} second={copy.solutionsTitle[1]} />
+        {copy.blocks.map((block) => (
+          <div
+            className="case-copy-screens"
+            key={block.title}
+            style={{ alignItems: "center", gap: "48px", marginTop: "48px" }}
+          >
+            <div>
+              <h3>{block.title}</h3>
+              <p>{block.description}</p>
+            </div>
+            <div
+              style={{
+                display: "grid",
+                gridTemplateColumns: `repeat(${block.images.length}, minmax(0, 1fr))`,
+                gap: "16px",
+                alignItems: "center",
+              }}
+            >
+              {block.images.map((img) => (
+                <img
+                  key={img}
+                  src={asset(img)}
+                  alt=""
+                  style={{
+                    width: "100%",
+                    maxHeight: "520px",
+                    objectFit: "contain",
+                    borderRadius: "12px",
+                  }}
+                />
+              ))}
+            </div>
+          </div>
+        ))}
+      </section>
+
+      <footer className="case-navigation">
+        <div className="case-container case-navigation-inner">
+          <Link to="/#trabajos">{copy.back}</Link>
+          <Link to="/almundo">
+            {copy.nextCaseLabel} {copy.nextCaseTitle}
+          </Link>
+        </div>
+      </footer>
+    </main>
+  );
+} 
