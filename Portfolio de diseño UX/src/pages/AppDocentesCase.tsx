@@ -83,7 +83,7 @@ const caseCopy = {
       },
     ],
     architectureTitle: ["Flujos de navegación", "Arquitectura de la app"],
-    architectureImage: "ai-docentes.jpg",
+    architectureImage: "ai-docentes.png",
     wireframesTitle: ["Exploración", "Diseño de wireframes"],
     wireframes: ["Moc_1 1.png", "moc3.png", "moc4.png", "moc5.png"],
     solutionsTitle: ["Diseño de interfaz", "Prototipos y pantallas finales"],
