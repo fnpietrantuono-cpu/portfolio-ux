@@ -3,6 +3,7 @@ import { type MouseEvent, useState } from "react";
 export type Language = "ES" | "EN";
 
 const projectImages = ["/assets/29dff.png", "/assets/ef924.png", "/assets/d774d.png"];
+const projectRoutes = ["/app-docentes", "/almundo", "/asistente-ia"] as const;
 
 export const content = {
   ES: {
@@ -337,10 +338,7 @@ export default function App() {
                 <p className="project-category">{project.category}</p>
                 <h3>{project.title}</h3>
                 <p className="project-description">{project.description}</p>
-                <a
-                  className="case-link"
-                  href={index === 1 ? "/almundo" : index === 2 ? "/asistente-ia" : "#contacto"}
-                >
+                <a className="case-link" href={projectRoutes[index]}>
                   {copy.caseButton} <Arrow />
                 </a>
               </article>
