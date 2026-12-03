@@ -176,4 +176,95 @@
 
 .uade-step {
   display: grid;
-  grid-template-columns:
+  grid-template-columns: 1fr 1.2fr;
+  align-items: center;
+  gap: 48px;
+}
+
+.uade-step--image-left .uade-step-media {
+  order: -1;
+}
+
+.uade-step-copy h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.uade-step-copy p {
+  margin-top: 12px;
+  color: #d4d4d8;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.uade-chatgpt-frame {
+  margin-top: 40px;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.uade-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 40px 0 64px;
+  border-top: 1px solid #1d1d22;
+}
+
+.uade-footer span {
+  display: block;
+  color: #b3b3b3;
+  font-size: 12px;
+}
+
+.uade-footer a {
+  color: #ffffff;
+  font-size: 14px;
+  transition: color 0.2s ease;
+}
+
+.uade-footer a:hover {
+  color: #c084fc;
+}
+
+@media (max-width: 768px) {
+  .uade-page .site-header,
+  .uade-container {
+    width: calc(100% - 32px);
+  }
+
+  .uade-hero {
+    padding-top: 96px;
+    padding-bottom: 32px;
+  }
+
+  .uade-back {
+    margin-bottom: 24px;
+  }
+
+  .uade-section {
+    padding: 48px 0;
+  }
+
+  .uade-two-col,
+  .uade-step {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .uade-step--image-left .uade-step-media {
+    order: 0;
+  }
+
+  .uade-steps {
+    gap: 44px;
+  }
+
+  .uade-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}    
