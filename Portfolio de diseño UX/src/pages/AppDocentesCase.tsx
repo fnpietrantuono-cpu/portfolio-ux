@@ -11,7 +11,7 @@ const caseCopy = {
     category: "PRODUCT DESIGN | IOS & ANDROID",
     title: "App docentes UADE",
     intro:
-      "Diseño de la aplicación móvil de gestión académica para el cuerpo docente de UADE, pensada para centralizar cursos, agenda, asistencia, horas dictadas y comunicaciones en un solo lugar.",
+      "Aplicación móvil de gestión académica para el cuerpo docente de UADE, diseñada para consultar cursos, agenda, asistencia, horas dictadas y novedades desde el celular.",
     projectTitle: ["Empecemos", "Cómo fue el proyecto"],
     facts: [
       ["Mi rol", "Product Designer"],
@@ -22,52 +22,52 @@ const caseCopy = {
       ["Categoría de la app", "Mobile App (iOS / Android)\nEducación / Gestión docente"],
     ],
     needTitle: "¿Cuál era la necesidad?",
-    need: "Los docentes necesitaban una experiencia móvil ágil para consultar sus materias asignadas, horarios, aulas, asistencia y novedades sin depender exclusivamente de la versión web de escritorio entre clase y clase.",
+    need: "Los docentes necesitaban resolver consultas rápidas sobre sus cursos, horarios, aulas, asistencia y avisos desde el teléfono sin depender siempre de la computadora entre clases.",
     researchTitle: ["1.ª etapa", "Research con docentes"],
     researchIntro:
-      "Realizamos encuestas y entrevistas con docentes de distintas modalidades para identificar qué tareas resolvían con mayor frecuencia desde el celular y cuáles eran los principales puntos de fricción.",
+      "Realizamos encuestas y entrevistas con docentes de distintas modalidades para detectar sus tareas más frecuentes en mobile y sus principales fricciones.",
     results: [
-      ["80%", "Necesitaba consultar rápidamente horarios, aulas y comisiones antes de ingresar a clase"],
-      ["75%", "Valoró recibir notificaciones inmediatas sobre cambios de aula, avisos y novedades"],
-      ["80%", "Destacó la utilidad de registrar y visualizar asistencia y horas dictadas desde el móvil"],
+      ["80%", "Consultaba horarios, aulas y comisiones antes de entrar a clase"],
+      ["75%", "Valoró recibir avisos rápidos sobre cambios de aula y novedades"],
+      ["80%", "Destacó ver asistencia y horas dictadas desde el celular"],
     ],
     personasTitle: ["Conociendo al usuario", "Perfiles de docentes"],
     personas: [
       {
         name: "Docente titular / adjunto",
-        role: "Dicta materias en múltiples sedes y turnos",
-        bio: "Necesita acceder de un vistazo a sus cursos activos, confirmar el aula asignada minutos antes de entrar y revisar el listado de alumnos y la asistencia sin demoras.",
+        role: "Sedes y turnos rotativos",
+        bio: "Busca ver rápido sus materias, aula y asistencia.",
         image: "handsome-man-standing-street-holding-laptop 2.png",
       },
       {
-        name: "Docente de modalidad híbrida / online",
-        role: "Combina clases presenciales y virtuales",
-        bio: "Busca mantener organizada su agenda semanal, hacer seguimiento de sus horas dictadas y enterarse al instante de avisos administrativos o mensajes de la cátedra.",
+        name: "Docente híbrido / online",
+        role: "Cursada presencial y virtual",
+        bio: "Prioriza agenda, horas dictadas y notificaciones al día.",
         image: "Mask group.png",
       },
     ],
     wireframesTitle: ["Arquitectura y estructura", "Wireframes y flujos principales"],
     wireframesIntro:
-      "Definimos la estructura de navegación y jerarquía de pantallas priorizando los accesos más frecuentes: inicio con resumen del día, agenda semanal, detalle de cada curso y centro de notificaciones.",
+      "Definimos la navegación y jerarquía de pantallas priorizando los accesos cotidianos: inicio, agenda, notificaciones y detalle del curso.",
     wireframes: ["Moc_1 1.png", "moc3.png", "moc4.png", "moc5.png"],
     solutionsTitle: ["Diseño de interfaz", "Prototipos y pantallas finales"],
     blocks: [
       {
         title: "Home y resumen de cursos",
         description:
-          "Pantalla principal con acceso inmediato a los cursos activos, estado de cursada, horarios y aula asignada para facilitar el ingreso diario del docente.",
+          "Pantalla principal con el resumen del día, agenda y acceso directo a los cursos activos con horarios y aulas.",
         images: ["Home 2.png", "miscursos2 2.png"],
       },
       {
         title: "Agenda semanal y control de horas",
         description:
-          "Visualización clara del cronograma de clases por día y seguimiento detallado de las horas dictadas por materia y período.",
+          "Organización de clases y eventos por fecha junto al detalle de horas dictadas por materia y período.",
         images: ["Agenda 2.png", "mis_horas 2.png"],
       },
       {
         title: "Gestión de comisiones y asistencia",
         description:
-          "Acceso directo al detalle de cada curso, toma y consulta de asistencia por clase y alertas en tiempo real desde el centro de notificaciones.",
+          "Vista del curso con accesos clave, seguimiento de asistencia y avisos en un flujo simple y directo.",
         images: ["miscursos 4.png", "asistencia 2.png", "asistencia 3.png"],
       },
     ],
@@ -79,7 +79,7 @@ const caseCopy = {
     category: "PRODUCT DESIGN | IOS & ANDROID",
     title: "UADE Faculty App",
     intro:
-      "Design of the mobile academic management application for UADE faculty, built to centralize courses, schedules, attendance, teaching hours, and notifications in one place.",
+      "Mobile academic management app for UADE faculty, designed to check courses, schedule, attendance, teaching hours, and updates on mobile.",
     projectTitle: ["Let's start", "How the project unfolded"],
     facts: [
       ["My role", "Product Designer"],
@@ -90,52 +90,52 @@ const caseCopy = {
       ["App category", "Mobile App (iOS / Android)\nEducation / Faculty Management"],
     ],
     needTitle: "What was the need?",
-    need: "Faculty members needed a fast mobile experience to check assigned courses, schedules, classrooms, attendance, and updates between classes without relying solely on the desktop web portal.",
+    need: "Faculty needed quick mobile access to courses, schedules, classrooms, attendance, and alerts without relying solely on desktop between classes.",
     researchTitle: ["1st stage", "Faculty research"],
     researchIntro:
-      "We ran surveys and interviews with instructors across different teaching formats to identify the tasks they performed most often on mobile and their main pain points.",
+      "We ran surveys and interviews with instructors across formats to identify top mobile tasks and key friction points.",
     results: [
-      ["80%", "Needed quick access to schedules, classrooms, and course sections right before class"],
-      ["75%", "Valued instant notifications about classroom changes and academic updates"],
-      ["80%", "Highlighted tracking attendance and teaching hours directly from their phone"],
+      ["80%", "Checked schedules, classrooms, and sections before class"],
+      ["75%", "Valued instant alerts on classroom changes and updates"],
+      ["80%", "Highlighted tracking attendance and teaching hours on mobile"],
     ],
     personasTitle: ["Understanding users", "Faculty profiles"],
     personas: [
       {
         name: "Lead / Associate Professor",
-        role: "Teaches across multiple campuses and shifts",
-        bio: "Needs at-a-glance access to active courses, classroom assignments minutes before class, and fast attendance tracking.",
+        role: "Multiple campuses & shifts",
+        bio: "Wants fast access to courses, classroom, and attendance.",
         image: "handsome-man-standing-street-holding-laptop 2.png",
       },
       {
         name: "Hybrid / Online Instructor",
-        role: "Combines in-person and virtual sessions",
-        bio: "Wants an organized weekly schedule, clear visibility into logged teaching hours, and immediate administrative alerts.",
+        role: "In-person & virtual classes",
+        bio: "Focuses on schedule, teaching hours, and timely alerts.",
         image: "Mask group.png",
       },
     ],
     wireframesTitle: ["Architecture & structure", "Wireframes and main flows"],
     wireframesIntro:
-      "We defined the navigation structure and screen hierarchy prioritizing daily shortcuts: home overview, weekly schedule, course details, and notification center.",
+      "We shaped navigation and screen hierarchy around daily shortcuts: home, schedule, notifications, and course view.",
     wireframes: ["Moc_1 1.png", "moc3.png", "moc4.png", "moc5.png"],
     solutionsTitle: ["Interface design", "Prototypes and final screens"],
     blocks: [
       {
         title: "Home and course overview",
         description:
-          "Main dashboard giving immediate access to active courses, status, schedules, and assigned classrooms.",
+          "Main screen with daily overview, schedule, and direct access to active courses, times, and classrooms.",
         images: ["Home 2.png", "miscursos2 2.png"],
       },
       {
         title: "Weekly schedule and teaching hours",
         description:
-          "Clear daily class timeline and detailed tracking of teaching hours by course and term.",
+          "Daily and event schedule alongside teaching hours broken down by course and period.",
         images: ["Agenda 2.png", "mis_horas 2.png"],
       },
       {
         title: "Course management and attendance",
         description:
-          "Direct access to course details, class-by-class attendance records, and real-time alerts.",
+          "Course detail with quick actions, attendance tracking, and updates in a clean mobile flow.",
         images: ["miscursos 4.png", "asistencia 2.png", "asistencia 3.png"],
       },
     ],
@@ -274,12 +274,16 @@ export default function AppDocentesCase() {
           ))}
         </div>
 
-        <div className="case-feature case-feature-need">
-          <div className="case-need-visual">
+        <div
+          className="case-feature case-feature-need"
+          style={{ alignItems: "center", gap: "48px", marginTop: "56px" }}
+        >
+          <div className="case-need-visual" style={{ textAlign: "center" }}>
             <img
               className="case-composite case-composite-need"
-              src={asset("22222222222222222222222222222222 1.png")}
+              src={asset("miscursos2 2.png")}
               alt="Pantalla Mis cursos"
+              style={{ maxHeight: "480px", width: "auto", maxWidth: "100%", objectFit: "contain" }}
             />
           </div>
           <div className="case-need-copy">
@@ -311,29 +315,39 @@ export default function AppDocentesCase() {
 
       <section className="case-section case-container">
         <CaseTitle first={copy.personasTitle[0]} second={copy.personasTitle[1]} />
-        <div style={{ display: "grid", gap: "32px" }}>
+        <div
+          style={{
+            display: "grid",
+            gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))",
+            gap: "32px",
+            marginTop: "32px",
+          }}
+        >
           {copy.personas.map((persona) => (
             <article
               key={persona.name}
               style={{
-                display: "grid",
-                gridTemplateColumns: "140px 1fr",
-                gap: "28px",
+                display: "flex",
                 alignItems: "center",
-                padding: "24px",
-                border: "1px solid #262626",
-                borderRadius: "16px",
+                gap: "18px",
+                padding: "12px 0",
               }}
             >
               <img
                 src={asset(persona.image)}
                 alt={persona.name}
-                style={{ width: "140px", height: "140px", objectFit: "cover", borderRadius: "12px" }}
+                style={{
+                  width: "84px",
+                  height: "84px",
+                  flexShrink: 0,
+                  objectFit: "cover",
+                  borderRadius: "12px",
+                }}
               />
               <div>
-                <p style={{ color: "#c084fc", fontSize: "13px", margin: "0 0 6px" }}>{persona.role}</p>
-                <h3 style={{ margin: "0 0 10px", fontSize: "20px" }}>{persona.name}</h3>
-                <p style={{ color: "#b3b3b3", margin: 0, fontSize: "15px", lineHeight: 1.55 }}>
+                <p style={{ color: "#c084fc", fontSize: "12px", margin: "0 0 4px" }}>{persona.role}</p>
+                <h3 style={{ margin: "0 0 6px", fontSize: "18px" }}>{persona.name}</h3>
+                <p style={{ color: "#b3b3b3", margin: 0, fontSize: "14px", lineHeight: 1.45 }}>
                   {persona.bio}
                 </p>
               </div>
@@ -350,9 +364,11 @@ export default function AppDocentesCase() {
         <div
           style={{
             display: "grid",
-            gridTemplateColumns: "repeat(auto-fit, minmax(210px, 1fr))",
-            gap: "20px",
-            marginTop: "40px",
+            gridTemplateColumns: "repeat(auto-fit, minmax(160px, 1fr))",
+            gap: "16px",
+            maxWidth: "920px",
+            margin: "36px auto 0",
+            alignItems: "start",
           }}
         >
           {copy.wireframes.map((img) => (
@@ -360,7 +376,12 @@ export default function AppDocentesCase() {
               key={img}
               src={asset(img)}
               alt=""
-              style={{ width: "100%", borderRadius: "12px" }}
+              style={{
+                width: "100%",
+                maxHeight: "420px",
+                objectFit: "contain",
+                borderRadius: "12px",
+              }}
             />
           ))}
         </div>
@@ -369,7 +390,11 @@ export default function AppDocentesCase() {
       <section className="case-section case-container">
         <CaseTitle first={copy.solutionsTitle[0]} second={copy.solutionsTitle[1]} />
         {copy.blocks.map((block) => (
-          <div className="case-copy-screens" key={block.title}>
+          <div
+            className="case-copy-screens"
+            key={block.title}
+            style={{ alignItems: "center", gap: "48px", marginTop: "48px" }}
+          >
             <div>
               <h3>{block.title}</h3>
               <p>{block.description}</p>
@@ -379,6 +404,7 @@ export default function AppDocentesCase() {
                 display: "grid",
                 gridTemplateColumns: `repeat(${block.images.length}, minmax(0, 1fr))`,
                 gap: "16px",
+                alignItems: "center",
               }}
             >
               {block.images.map((img) => (
@@ -386,7 +412,12 @@ export default function AppDocentesCase() {
                   key={img}
                   src={asset(img)}
                   alt=""
-                  style={{ width: "100%", borderRadius: "12px" }}
+                  style={{
+                    width: "100%",
+                    maxHeight: "520px",
+                    objectFit: "contain",
+                    borderRadius: "12px",
+                  }}
                 />
               ))}
             </div>
