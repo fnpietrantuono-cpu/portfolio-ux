@@ -107,7 +107,7 @@ const caseCopy = {
         description:
           "Vista del curso con accesos clave, seguimiento de asistencia y avisos en un flujo simple y directo.",
         images: ["asistencia.png"],
-        imageSide: "left",
+        imageSide: "right",
       },
     ],
     nextCaseLabel: "Siguiente caso:",
@@ -214,7 +214,7 @@ const caseCopy = {
         description:
           "Course detail with quick actions, attendance tracking, and updates in a clean mobile flow.",
         images: ["asistencia.png"],
-        imageSide: "left",
+        imageSide: "right",
       },
     ],
     nextCaseLabel: "Next case:",
