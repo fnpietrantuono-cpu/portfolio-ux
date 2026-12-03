@@ -580,7 +580,7 @@ img {
 
   .hero-copy {
     position: static;
-    width: 100%;
+    width: 100% !important;
     margin: 0;
     transform: none;
   }
@@ -609,8 +609,8 @@ img {
   .button-row {
     display: flex;
     width: 100%;
-    margin: 0;
-    align-items: center;
+    margin-top: 24px;
+    align-items: stretch;
     justify-content: center;
     flex-direction: column;
     gap: 12px;
@@ -618,10 +618,13 @@ img {
   }
 
   .hero .button,
-  .contact-copy .button {
-    width: auto;
+  .contact-copy .button,
+  .contact-copy .button-primary,
+  .contact-copy .button-secondary {
+    width: 100%;
     max-width: 100%;
-    min-width: 190px;
+    min-width: 0;
+    padding: 14px 24px;
   }
 
   .profile,
