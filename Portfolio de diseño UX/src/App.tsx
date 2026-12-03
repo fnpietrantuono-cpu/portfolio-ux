@@ -20,6 +20,7 @@ export const content = {
       description:
         "Diseño sitios web, apps y productos digitales, apoyándome en investigación, métricas e inteligencia artificial.",
       cv: "Descargar mi CV",
+      cvFile: "/Florpietrantuono-cv-es.pdf",
       linkedin: "Ver mi LinkedIn",
     },
     workTitle: ["MIS TRABAJOS", "destacados"],
@@ -87,6 +88,7 @@ export const content = {
       description:
         "I design websites, apps, and digital products, drawing on research, metrics, and artificial intelligence.",
       cv: "Download my CV",
+      cvFile: "/Florpietrantuono-cv-en.pdf",
       linkedin: "View my LinkedIn",
     },
     workTitle: ["MY FEATURED", "work"],
@@ -309,7 +311,7 @@ export default function App() {
                 justifyContent: "flex-end",
               }}
             >
-              <a className="button button-primary" href="/Florencia-Pietrantuono-CV.pdf" download>
+              <a className="button button-primary" href={copy.hero.cvFile} download>
                 {copy.hero.cv} <Arrow dark />
               </a>
               <a
