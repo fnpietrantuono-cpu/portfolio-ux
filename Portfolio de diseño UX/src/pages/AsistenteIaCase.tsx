@@ -48,28 +48,28 @@ const caseCopy = {
         title: "Búsqueda inicial",
         description:
           "El usuario inicia su búsqueda seleccionando la modalidad de carrera e ingresando la temática o materia a consultar.",
-        image: "paso-1.png",
+        image: "IA-2.png",
         alt: "Pantalla inicial del metabuscador de bibliografía con IA de UADE",
       },
       {
         title: "Resultados y acciones",
         description:
           "El usuario refina su búsqueda mediante filtros laterales (publicación, idioma y formato) y desde cada tarjeta puede copiar la cita en normas APA 7, guardarla en favoritos o derivar la consulta al asistente IA.",
-        image: "paso-2.png",
+        image: "IA-3.png",
         alt: "Resultados de búsqueda con filtros laterales y tarjetas con acciones APA 7, favoritos y asistente IA",
       },
       {
         title: "La vista ampliada",
         description:
           "Desde esta ventana emergente, el estudiante consulta los datos editoriales y la sinopsis del material, manteniendo acceso directo para copiar la cita APA, guardarlo en favoritos o consultar al asistente IA.",
-        image: "paso-3.png",
+        image: "IA-4.png",
         alt: "Ventana emergente con detalle del libro, sinopsis y acciones rápidas",
       },
       {
         title: "Personalización del sitio",
         description:
           "El usuario accede a un panel lateral de Favoritos donde centraliza, consulta y gestiona los libros guardados para reutilizarlos en sus entregas.",
-        image: "paso-4.png",
+        image: "IA-5.png",
         alt: "Panel lateral de favoritos con los libros guardados por el usuario",
       },
     ],
@@ -125,28 +125,28 @@ const caseCopy = {
         title: "Initial search",
         description:
           "Users start their search by choosing the degree track and entering the topic or course to look up.",
-        image: "paso-1.png",
+        image: "IA-2.png",
         alt: "Initial screen of the UADE AI bibliography metasearch",
       },
       {
         title: "Results and actions",
         description:
           "Users refine results with side filters (publication, language, and format) and from each card can copy the APA 7 citation, save to favorites, or send the query to the AI assistant.",
-        image: "paso-2.png",
+        image: "IA-3.png",
         alt: "Search results with side filters and cards for APA 7 copy, favorites, and AI assistant",
       },
       {
         title: "Expanded view",
         description:
           "From this modal window, students review publishing details and the book synopsis while keeping quick access to copy the APA citation, save to favorites, or ask the AI assistant.",
-        image: "paso-3.png",
+        image: "IA-4.png",
         alt: "Modal dialog showing book metadata, synopsis, and quick actions",
       },
       {
         title: "Site personalization",
         description:
           "Users open a Favorites side drawer to centralize, review, and manage saved books for their coursework.",
-        image: "paso-4.png",
+        image: "IA-5.png",
         alt: "Favorites drawer listing saved books",
       },
     ],
@@ -270,7 +270,7 @@ export default function AsistenteIaCase() {
         <h1 className="uade-hero-title">{copy.title}</h1>
         <p className="uade-intro">{copy.intro}</p>
         <div className="uade-hero-frame">
-          <img src={asset("hero.png")} alt="Metabuscador de bibliografía con IA de UADE" />
+          <img src={asset("IA-1.png")} alt="Metabuscador de bibliografía con IA de UADE" />
         </div>
       </section>
 
@@ -343,7 +343,7 @@ export default function AsistenteIaCase() {
           </ul>
         </div>
         <div className="uade-chatgpt-frame">
-          <img src={asset("chatgpt.png")} alt="Asistente bibliográfico en ChatGPT para UADE" />
+          <img src={asset("IA-6.png")} alt="Asistente bibliográfico en ChatGPT para UADE" />
         </div>
       </section>
 
