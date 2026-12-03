@@ -523,30 +523,38 @@ export default function AppDocentesCase() {
       </section>
 
       <section className="case-section case-container">
-        <CaseTitle first={copy.wireframesTitle[0]} second={copy.wireframesTitle[1]} />
         <div
           style={{
             display: "grid",
-            gridTemplateColumns: "repeat(4, minmax(0, 1fr))",
-            gap: "10px",
-            maxWidth: "780px",
-            margin: "32px auto 0",
+            gridTemplateColumns: "minmax(220px, 280px) minmax(0, 1fr)",
+            gap: "32px",
             alignItems: "start",
           }}
         >
-          {copy.wireframes.map((img) => (
-            <img
-              key={img}
-              src={asset(img)}
-              alt=""
-              style={{
-                width: "100%",
-                maxHeight: "400px",
-                objectFit: "contain",
-                borderRadius: "10px",
-              }}
-            />
-          ))}
+          <CaseTitle first={copy.wireframesTitle[0]} second={copy.wireframesTitle[1]} />
+          <div
+            style={{
+              display: "grid",
+              gridTemplateColumns: "repeat(4, minmax(0, 1fr))",
+              gap: "10px",
+              alignItems: "start",
+            }}
+          >
+            {copy.wireframes.map((img, index) => (
+              <img
+                key={img}
+                src={asset(img)}
+                alt=""
+                style={{
+                  width: "100%",
+                  maxHeight: "420px",
+                  objectFit: "contain",
+                  borderRadius: "10px",
+                  marginTop: index % 2 === 1 ? "28px" : "0px",
+                }}
+              />
+            ))}
+          </div>
         </div>
       </section>
 
