@@ -5,7 +5,7 @@ export default function CaseNavigation() {
     <footer className="case-navigation">
       <div className="case-container case-navigation-inner">
         <Link to="/#trabajos">← Volver a trabajos</Link>
-        <Link to="/webcampus">Siguiente proyecto: Webcampus docentes →</Link>
+        <Link to="/asistente-ia">Siguiente proyecto: Asistente IA →</Link>
       </div>
     </footer>
   );
