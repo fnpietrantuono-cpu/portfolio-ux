@@ -522,31 +522,22 @@ export default function AppDocentesCase() {
         </div>
       </section>
 
-      <section
-        className="case-section"
-        style={{
-          width: "100%",
-          maxWidth: "1440px",
-          margin: "0 auto",
-          paddingLeft: "48px",
-          paddingRight: "48px",
-        }}
-      >
+      <section className="case-section case-container">
         <div
           style={{
-            display: "grid",
-            gridTemplateColumns: "210px minmax(0, 1fr)",
-            gap: "32px",
+            display: "flex",
+            justifyContent: "space-between",
             alignItems: "center",
+            gap: "24px",
           }}
         >
           <CaseTitle first={copy.wireframesTitle[0]} second={copy.wireframesTitle[1]} />
           <div
             style={{
-              display: "grid",
-              gridTemplateColumns: "repeat(4, minmax(0, 1fr))",
-              gap: "20px",
+              display: "flex",
+              justifyContent: "flex-end",
               alignItems: "center",
+              gap: "12px",
             }}
           >
             {copy.wireframes.map((img) => (
@@ -555,9 +546,8 @@ export default function AppDocentesCase() {
                 src={asset(img)}
                 alt=""
                 style={{
-                  width: "100%",
-                  height: "auto",
-                  maxHeight: "680px",
+                  height: "360px",
+                  width: "auto",
                   objectFit: "contain",
                   borderRadius: "12px",
                   display: "block",
@@ -616,4 +606,4 @@ export default function AppDocentesCase() {
       </footer>
     </main>
   );
-} 
+}
