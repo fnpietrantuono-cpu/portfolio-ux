@@ -524,43 +524,32 @@ export default function AppDocentesCase() {
 
       {/* WIREFRAMES (sección corregida) */}
       <section className="case-section case-container">
+        <CaseTitle first={copy.wireframesTitle[0]} second={copy.wireframesTitle[1]} />
+
         <div
           style={{
-            display: "flex",
+            display: "grid",
+            gridTemplateColumns: `repeat(${copy.wireframes.length}, minmax(0, 1fr))`,
+            gap: "0px",
             alignItems: "center",
-            gap: "48px",
+            marginTop: "40px",
+            paddingBlock: "120px",
           }}
         >
-          <div style={{ flex: "0 0 220px" }}>
-            <CaseTitle first={copy.wireframesTitle[0]} second={copy.wireframesTitle[1]} />
-          </div>
-
-          <div
-            style={{
-              flex: 1,
-              minWidth: 0,
-              display: "grid",
-              gridTemplateColumns: `repeat(${copy.wireframes.length}, minmax(0, 1fr))`,
-              gap: "12px",
-              alignItems: "center",
-            }}
-          >
-            {copy.wireframes.map((img) => (
-              <img
-                key={img}
-                src={asset(img)}
-                alt=""
-                style={{
-                  width: "100%",
-                  height: "auto",
-                  maxHeight: "460px",
-                  objectFit: "contain",
-                  borderRadius: "12px",
-                  display: "block",
-                }}
-              />
-            ))}
-          </div>
+          {copy.wireframes.map((img) => (
+            <img
+              key={img}
+              src={asset(img)}
+              alt=""
+              style={{
+                width: "100%",
+                height: "auto",
+                display: "block",
+                transform: "scale(1.8)",
+                transformOrigin: "center",
+              }}
+            />
+          ))}
         </div>
       </section>
 
