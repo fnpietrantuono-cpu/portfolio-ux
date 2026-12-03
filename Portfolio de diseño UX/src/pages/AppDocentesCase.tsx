@@ -528,17 +528,18 @@ export default function AppDocentesCase() {
             display: "flex",
             justifyContent: "space-between",
             alignItems: "center",
-            gap: "24px",
+            gap: "32px",
+            flexWrap: "wrap",
           }}
         >
           <CaseTitle first={copy.wireframesTitle[0]} second={copy.wireframesTitle[1]} />
           <div
             style={{
-              flex: 1,
               display: "flex",
               justifyContent: "flex-end",
               alignItems: "center",
-              gap: "14px",
+              gap: "12px",
+              marginLeft: "auto",
             }}
           >
             {copy.wireframes.map((img) => (
@@ -547,9 +548,8 @@ export default function AppDocentesCase() {
                 src={asset(img)}
                 alt=""
                 style={{
-                  height: "480px",
+                  height: "460px",
                   width: "auto",
-                  maxWidth: "24%",
                   objectFit: "contain",
                   borderRadius: "12px",
                   display: "block",
