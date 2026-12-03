@@ -6,16 +6,16 @@ const projectImages = ["/assets/29dff.png", "/assets/ef924.png", "/assets/d774d.
 const projectRoutes = ["/app-docentes", "/almundo", "/asistente-ia"] as const;
 
 const tools = [
-  { name: "Figma", icon: "/assets/tools/figma.svg" },
-  { name: "Adobe Creative Cloud", icon: "/assets/tools/adobe-cc.svg" },
-  { name: "Axure", icon: "/assets/tools/axure.svg" },
-  { name: "Hotjar", icon: "/assets/tools/hotjar.svg" },
-  { name: "Microsoft Clarity", icon: "/assets/tools/clarity.svg" },
-  { name: "Trello", icon: "/assets/tools/trello.svg" },
-  { name: "Jira", icon: "/assets/tools/jira.svg" },
-  { name: "ChatGPT", icon: "/assets/tools/chatgpt.svg" },
-  { name: "Gemini", icon: "/assets/tools/gemini.svg" },
-  { name: "Lovable", icon: "/assets/tools/lovable.svg" },
+  { name: "Figma", icon: "/assets/figma.svg" },
+  { name: "Adobe Creative Cloud", icon: "/assets/adobe-cc.svg" },
+  { name: "Axure", icon: "/assets/axure.svg" },
+  { name: "Hotjar", icon: "/assets/hotjar.svg" },
+  { name: "Microsoft Clarity", icon: "/assets/clarity.svg" },
+  { name: "Trello", icon: "/assets/trello.svg" },
+  { name: "Jira", icon: "/assets/jira.svg" },
+  { name: "ChatGPT", icon: "/assets/chatgpt.svg" },
+  { name: "Gemini", icon: "/assets/gemini.svg" },
+  { name: "Lovable", icon: "/assets/lovable.svg" },
 ] as const;
 
 export const content = {
