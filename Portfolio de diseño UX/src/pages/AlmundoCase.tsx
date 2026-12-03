@@ -13,15 +13,14 @@ const caseCopy = {
     title: "Almundo app",
     intro:
       "Diseño end-to-end de la nueva aplicación mobile de Almundo, en dos etapas: un MVP enfocado en la búsqueda, reserva y gestión de vuelos, y una segunda versión con ofertas, búsquedas recientes y hoteles, basada en research con usuarios.",
-    date: "Product design - 2026",
-    projectTitle: ["CÓMO FUE EL", "proyecto"],
+    projectTitle: ["Empecemos", "Cómo fue el proyecto"],
     facts: [
-      ["Mi rol", "Product designer"],
+      ["Mi rol", "Product Designer"],
       [
         "El equipo",
         "Única product designer en un equipo de 6 personas (1 technical lead, 3 devs y 1 PO).",
       ],
-      ["Categoría de la app", "Mobile App (IOS / Android)\nTurismo / viajes"],
+      ["Categoría de la app", "Mobile App (iOS / Android)\nTurismo / Viajes"],
     ],
     metrics: [
       ["9", "meses de trabajo"],
@@ -30,7 +29,7 @@ const caseCopy = {
     ],
     needTitle: "¿Cuál era la necesidad del cliente?",
     need: "Almundo necesitaba transformar su experiencia web en una aplicación mobile clara y escalable. El desafío fue entender qué necesitaban los viajeros, priorizar los flujos principales y reducir la fricción durante la búsqueda, compra y gestión de sus reservas.",
-    scopeTitle: ["ALCANCE DEL", "MVP"],
+    scopeTitle: ["1.ª etapa", "Cómo fue el MVP"],
     scopeIntro:
       "Partiendo de un research acotado, tomé como referencia la versión web existente y me basé en métricas de Clarity y encuestas previas para priorizar y jerarquizar la información.",
     mvpCardTitles: ["Onboarding", "Vuelos", "Mi Cuenta", "Checkout"],
@@ -52,8 +51,8 @@ const caseCopy = {
         "Perfil, datos personales, centro de ayuda, historial e itinerarios de reservas y atajos contextuales pre-viaje.",
       ],
     ],
-    architecture: "ARQUITECTURA",
-    solutionsTitle: ["SOLUCIONES EN", "prototipos"],
+    architecture: ["Flujos de navegación", "Arquitectura de la app"],
+    solutionsTitle: ["Prototipos", "Diseño de producto"],
     loginTitle: "Login y registro",
     login:
       "Estas pantallas dan la bienvenida al usuario facilitando el registro y el inicio de sesión ágil a través de Gmail o Apple, incorporando estados de error claros durante la carga de datos.",
@@ -66,7 +65,7 @@ const caseCopy = {
     profileTitle: "Perfil y gestión de reservas",
     profile:
       "En esta sección el usuario encuentra sus datos personales y accede a la gestión de sus reservas, permitiéndole escanear el estado de cada una, el itinerario completo y la información útil para su viaje.",
-    iterationsTitle: ["ITERACIONES", "segunda etapa"],
+    iterationsTitle: ["2.ª etapa", "Iteraciones y evolución"],
     iterationsLead: "De la compra a la retención diaria",
     iterations:
       "Con el MVP en producción, encuestamos a los primeros usuarios de la app para entender qué haría que la elijan en su día a día, y no solo cuando tienen un viaje próximo. Los números nos ayudaron a entender qué necesitábamos agregar en la segunda versión.",
@@ -85,15 +84,14 @@ const caseCopy = {
     title: "Almundo app",
     intro:
       "End-to-end design of Almundo's new mobile app in two stages: an MVP focused on flight search, booking, and management, followed by a second version with offers, recent searches, and hotels, informed by user research.",
-    date: "Product design - 2026",
-    projectTitle: ["HOW THE", "project unfolded"],
+    projectTitle: ["Let's start", "How the project unfolded"],
     facts: [
-      ["My role", "Product designer"],
+      ["My role", "Product Designer"],
       [
         "The team",
         "Sole product designer on a six-person team with one technical lead, three developers, and one PO.",
       ],
-      ["App category", "Mobile App (iOS / Android)\nTravel / tourism"],
+      ["App category", "Mobile App (iOS / Android)\nTravel / Tourism"],
     ],
     metrics: [
       ["9", "months of work"],
@@ -102,7 +100,7 @@ const caseCopy = {
     ],
     needTitle: "What did the client need?",
     need: "Almundo needed to transform its web experience into a clear, scalable mobile application. The challenge was to understand traveler needs, prioritize the main flows, and reduce friction throughout search, purchase, and booking management.",
-    scopeTitle: ["MVP", "scope"],
+    scopeTitle: ["1st stage", "How the MVP was built"],
     scopeIntro:
       "Starting with focused research, I used the existing website, Clarity metrics, and previous surveys to prioritize and organize the information.",
     mvpCardTitles: ["Onboarding", "Flights", "My Account", "Checkout"],
@@ -124,8 +122,8 @@ const caseCopy = {
         "Profile, personal data, help center, booking history and itineraries, and contextual pre-trip shortcuts.",
       ],
     ],
-    architecture: "INFORMATION ARCHITECTURE",
-    solutionsTitle: ["SOLUTIONS IN", "prototypes"],
+    architecture: ["Navigation flows", "App architecture"],
+    solutionsTitle: ["Prototypes", "Product design"],
     loginTitle: "Login and registration",
     login:
       "These screens welcome users and streamline registration and sign-in through Gmail or Apple, with clear error states while entering information.",
@@ -138,7 +136,7 @@ const caseCopy = {
     profileTitle: "Profile and booking management",
     profile:
       "Users can find their personal details and manage bookings, scan each booking's status, review the full itinerary, and access useful travel information.",
-    iterationsTitle: ["ITERATIONS", "second stage"],
+    iterationsTitle: ["2nd stage", "Iterations and growth"],
     iterationsLead: "From purchase to everyday retention",
     iterations:
       "With the MVP in production, we surveyed the first app users to understand what would make them choose it day to day, not only before a trip. The numbers showed us what needed to be added in the second version.",
@@ -233,10 +231,13 @@ function CaseHeader({
 
 function CaseTitle({ first, second }: { first: string; second?: string }) {
   return (
-    <h2 className="case-title">
-      <span>{first}</span>
-      {second && <em>{second}</em>}
-    </h2>
+    <div className="case-title-group">
+      <span className="case-title-eyebrow">
+        <span className="case-title-line" aria-hidden="true" />
+        <em>{first}</em>
+      </span>
+      {second && <h2 className="case-title">{second}</h2>}
+    </div>
   );
 }
 
@@ -260,7 +261,6 @@ export default function AlmundoCase() {
           <p className="case-kicker">{copy.category}</p>
           <h1>{copy.title}</h1>
           <p className="case-intro">{copy.intro}</p>
-          <p className="case-date">{copy.date}</p>
         </div>
         <div className="case-hero-visual">
           <img
@@ -321,7 +321,7 @@ export default function AlmundoCase() {
       </section>
 
       <section className="case-section case-container">
-        <CaseTitle first={copy.architecture} />
+        <CaseTitle first={copy.architecture[0]} second={copy.architecture[1]} />
         <div className="architecture-board">
           <img
             src={asset("composites/architecture.png")}
