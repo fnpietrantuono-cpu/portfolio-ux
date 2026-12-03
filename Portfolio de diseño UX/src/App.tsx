@@ -338,7 +338,10 @@ export default function App() {
                 <p className="project-category">{project.category}</p>
                 <h3>{project.title}</h3>
                 <p className="project-description">{project.description}</p>
-                <Link className="case-link" to={index === 1 ? "/almundo" : "#contacto"}>
+                <Link
+                  className="case-link"
+                  to={index === 1 ? "/almundo" : index === 2 ? "/asistente-ia" : "#contacto"}
+                >
                   {copy.caseButton} <Arrow />
                 </Link>
               </article>
