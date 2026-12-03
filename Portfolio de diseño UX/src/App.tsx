@@ -7,8 +7,8 @@ const projectRoutes = ["/app-docentes", "/almundo", "/asistente-ia"] as const;
 
 const tools = [
   { name: "Figma", icon: "/assets/figma.svg" },
-  { name: "Adobe Creative Cloud", icon: "/assets/adobe-cc.svg" },
-  { name: "Axure", icon: "/assets/axure.svg" },
+  { name: "Illustrator", icon: "/assets/illustrator.svg" },
+  { name: "Photoshop", icon: "/assets/photoshop.svg" },
   { name: "Hotjar", icon: "/assets/hotjar.svg" },
   { name: "Microsoft Clarity", icon: "/assets/clarity.svg" },
   { name: "Trello", icon: "/assets/trello.svg" },
