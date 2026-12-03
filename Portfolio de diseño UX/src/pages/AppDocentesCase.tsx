@@ -304,6 +304,80 @@ function CaseTitle({ first, second }: { first: string; second?: string }) {
   );
 }
 
+/**
+ * Recorta el margen transparente de un PNG al cargarlo,
+ * así todos los celulares quedan del mismo tamaño.
+ */
+function CroppedImage({ src, maxWidth = 240 }: { src: string; maxWidth?: number }) {
+  const [url, setUrl] = useState<string | null>(null);
+
+  useEffect(() => {
+    let cancelled = false;
+    const img = new Image();
+
+    img.onload = () => {
+      try {
+        const canvas = document.createElement("canvas");
+        canvas.width = img.naturalWidth;
+        canvas.height = img.naturalHeight;
+        const ctx = canvas.getContext("2d", { willReadFrequently: true });
+        if (!ctx) throw new Error("no ctx");
+        ctx.drawImage(img, 0, 0);
+
+        const { data, width, height } = ctx.getImageData(0, 0, canvas.width, canvas.height);
+        let minX = width;
+        let minY = height;
+        let maxX = -1;
+        let maxY = -1;
+
+        for (let y = 0; y < height; y++) {
+          for (let x = 0; x < width; x++) {
+            // alpha > 200: solo el cuerpo del celular, ignora sombras suaves
+            if (data[(y * width + x) * 4 + 3] > 200) {
+              if (x < minX) minX = x;
+              if (x > maxX) maxX = x;
+              if (y < minY) minY = y;
+              if (y > maxY) maxY = y;
+            }
+          }
+        }
+
+        if (maxX < 0) throw new Error("empty image");
+
+        const w = maxX - minX + 1;
+        const h = maxY - minY + 1;
+        const out = document.createElement("canvas");
+        out.width = w;
+        out.height = h;
+        out.getContext("2d")!.drawImage(canvas, minX, minY, w, h, 0, 0, w, h);
+
+        if (!cancelled) setUrl(out.toDataURL("image/png"));
+      } catch {
+        if (!cancelled) setUrl(src);
+      }
+    };
+
+    img.onerror = () => {
+      if (!cancelled) setUrl(src);
+    };
+    img.src = src;
+
+    return () => {
+      cancelled = true;
+    };
+  }, [src]);
+
+  if (!url) return <div style={{ width: "100%", maxWidth: `${maxWidth}px`, aspectRatio: "1 / 2" }} />;
+
+  return (
+    <img
+      src={url}
+      alt=""
+      style={{ width: "100%", maxWidth: `${maxWidth}px`, height: "auto", display: "block" }}
+    />
+  );
+}
+
 export default function AppDocentesCase() {
   const [language, setLanguage] = useState<Language>("ES");
   const copy = caseCopy[language];
@@ -529,26 +603,15 @@ export default function AppDocentesCase() {
         <div
           style={{
             display: "grid",
-            gridTemplateColumns: `repeat(${copy.wireframes.length}, minmax(0, 1fr))`,
-            gap: "0px",
+            gridTemplateColumns: "repeat(auto-fit, minmax(160px, 1fr))",
+            gap: "24px",
             alignItems: "center",
-            marginTop: "40px",
-            paddingBlock: "120px",
+            justifyItems: "center",
+            marginTop: "48px",
           }}
         >
           {copy.wireframes.map((img) => (
-            <img
-              key={img}
-              src={asset(img)}
-              alt=""
-              style={{
-                width: "100%",
-                height: "auto",
-                display: "block",
-                transform: "scale(1.8)",
-                transformOrigin: "center",
-              }}
-            />
+            <CroppedImage key={img} src={asset(img)} maxWidth={240} />
           ))}
         </div>
       </section>
