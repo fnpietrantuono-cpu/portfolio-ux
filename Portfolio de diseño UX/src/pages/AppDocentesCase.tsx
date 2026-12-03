@@ -31,24 +31,60 @@ const caseCopy = {
       ["75%", "Valoró recibir avisos rápidos sobre cambios de aula y novedades"],
       ["80%", "Destacó ver asistencia y horas dictadas desde el celular"],
     ],
+    needsTitle: ["Usuarios", "Necesidades"],
+    needsPoints: [
+      "Ante la primera pregunta de nuestra investigación, sobre el nivel de satisfacción de webcampus, descubrimos que de por sí, la tasa de satisfacción era baja: la mayoría manifestó que la plataforma web le quedaba chica ya que no existía una app y la versión responsive les resultaba incómoda.",
+      "Ante la consulta sobre si querían una app de webcampus, la mayoría expresó que sí lo usarían para todas sus actividades salvo la de pasar notas por la responsabilidad que implicaba.",
+      "Todos coincidieron en que sería útil ver información sobre los cursos en los que daban clases.",
+      "Encontraban una gran dificultad para comunicarse con los alumnos y querían abordarlos por la mayor cantidad de canales posibles: acceder a las novedades y notificaciones de la Universidad, como lo hacían los alumnos, y tener un acceso directo a Teams, ya que los alumnos les escribían por ese canal a toda hora del día.",
+    ],
     personasTitle: ["Conociendo al usuario", "Perfiles de docentes"],
     personas: [
       {
-        name: "Docente titular / adjunto",
-        role: "Sedes y turnos rotativos",
-        bio: "Busca ver rápido sus materias, aula y asistencia.",
+        name: "Bautista",
+        quote: '"Practicamente hago todo con el celular"',
+        meta: [
+          "Es docente y también, administrativo",
+          "Trabaja hace 6 años en la institución",
+        ],
+        frustrations: [
+          "Los procesos muy burocráticos",
+          "Repetir varias veces un mismo mensaje",
+          "El sistema no se ajusta a todas sus necesidades:",
+          "Realizar tareas presenciales cuando podrían ser desde la app",
+        ],
+        goals: [
+          "Tener una comunicación fluida con los alumnos, que puedan comentarle y reaccionar",
+          "Poder hacer sus tareas desde la app del celu",
+          "Que haya integración entre las secciones de la plataforma",
+          "Tener un resumen con información de los alumnos: promedio, año, % de asistencia",
+        ],
         image: "handsome-man-standing-street-holding-laptop 2.png",
       },
       {
-        name: "Docente híbrido / online",
-        role: "Cursada presencial y virtual",
-        bio: "Prioriza agenda, horas dictadas y notificaciones al día.",
+        name: "Patricia",
+        quote: '"Amo investigar nuevos recursos para mis clases"',
+        meta: [
+          "Vive con sus dos hijos en zona sur",
+          "Le encanta ir a talleres para distenderse",
+        ],
+        frustrations: [
+          "Que no haya un canal único de comunicación",
+          "Que haya más de una plataforma estudiantil",
+          "El sistema es poco flexible y no permite customización",
+          "Perder mucho tiempo en cuestiones que deberían estar automatizadas",
+        ],
+        goals: [
+          "Usar la pataforma dentro de la clase para cuestiones prioritarias",
+          "Poder comunicarse con los alumnos de forma unilateral",
+          "Poder acceder a la información de sus cursos de manera más rápida y sin tener que ingresar a la plataforma en la pc",
+        ],
         image: "Mask group.png",
       },
     ],
-    wireframesTitle: ["Arquitectura y estructura", "Wireframes y flujos principales"],
-    wireframesIntro:
-      "Definimos la navegación y jerarquía de pantallas priorizando los accesos cotidianos: inicio, agenda, notificaciones y detalle del curso.",
+    architectureTitle: ["Flujos de navegación", "Arquitectura de la app"],
+    architectureImage: "ai-docentes.jpg",
+    wireframesTitle: ["Exploración", "Diseño de wireframes"],
     wireframes: ["Moc_1 1.png", "moc3.png", "moc4.png", "moc5.png"],
     solutionsTitle: ["Diseño de interfaz", "Prototipos y pantallas finales"],
     blocks: [
@@ -99,24 +135,60 @@ const caseCopy = {
       ["75%", "Valued instant alerts on classroom changes and updates"],
       ["80%", "Highlighted tracking attendance and teaching hours on mobile"],
     ],
+    needsTitle: ["Users", "Needs"],
+    needsPoints: [
+      "Regarding satisfaction with Webcampus, most faculty reported low satisfaction because there was no mobile app and the responsive web version felt uncomfortable.",
+      "Most faculty said they would use a Webcampus app for daily tasks except grading due to the responsibility involved.",
+      "All participants agreed it would be useful to see information about the courses they teach.",
+      "Faculty reported friction communicating with students and wanted more channels: access to university news and notifications, plus direct Teams access since students messaged them there throughout the day.",
+    ],
     personasTitle: ["Understanding users", "Faculty profiles"],
     personas: [
       {
-        name: "Lead / Associate Professor",
-        role: "Multiple campuses & shifts",
-        bio: "Wants fast access to courses, classroom, and attendance.",
+        name: "Bautista",
+        quote: '"I practically do everything on my phone"',
+        meta: [
+          "Faculty member and administrative staff",
+          "6 years at the institution",
+        ],
+        frustrations: [
+          "Overly bureaucratic processes",
+          "Repeating the same message multiple times",
+          "System does not fit all needs:",
+          "Doing in-person tasks that could be done in the app",
+        ],
+        goals: [
+          "Smooth communication with students, including comments and reactions",
+          "Complete tasks from the mobile app",
+          "Integration across sections of the platform",
+          "Summary of student data: average, year, % attendance",
+        ],
         image: "handsome-man-standing-street-holding-laptop 2.png",
       },
       {
-        name: "Hybrid / Online Instructor",
-        role: "In-person & virtual classes",
-        bio: "Focuses on schedule, teaching hours, and timely alerts.",
+        name: "Patricia",
+        quote: '"I love researching new resources for my classes"',
+        meta: [
+          "Lives with her two children in southern Buenos Aires",
+          "Enjoys workshops to unwind",
+        ],
+        frustrations: [
+          "No single communication channel",
+          "More than one student platform",
+          "Inflexible system with no customization",
+          "Wasting time on tasks that should be automated",
+        ],
+        goals: [
+          "Use the platform during class for priority matters",
+          "Communicate with students one-way",
+          "Access course info faster without logging in on a desktop PC",
+        ],
         image: "Mask group.png",
       },
     ],
-    wireframesTitle: ["Architecture & structure", "Wireframes and main flows"],
-    wireframesIntro:
-      "We shaped navigation and screen hierarchy around daily shortcuts: home, schedule, notifications, and course view.",
+    architectureTitle: ["Navigation flows", "App architecture"],
+    architectureImage: "ai-docentes.jpg",
+    wireframesTitle: ["Exploration", "Wireframe design"],
     wireframes: ["Moc_1 1.png", "moc3.png", "moc4.png", "moc5.png"],
     solutionsTitle: ["Interface design", "Prototypes and final screens"],
     blocks: [
@@ -281,8 +353,8 @@ export default function AppDocentesCase() {
           <div className="case-need-visual" style={{ textAlign: "center" }}>
             <img
               className="case-composite case-composite-need"
-              src={asset("miscursos2 2.png")}
-              alt="Pantalla Mis cursos"
+              src={asset("partida.png")}
+              alt="Pantalla partida de la app docentes"
               style={{ maxHeight: "480px", width: "auto", maxWidth: "100%", objectFit: "contain" }}
             />
           </div>
@@ -314,42 +386,120 @@ export default function AppDocentesCase() {
       </section>
 
       <section className="case-section case-container">
+        <div className="case-heading-row">
+          <CaseTitle first={copy.needsTitle[0]} second={copy.needsTitle[1]} />
+          <ul
+            style={{
+              margin: 0,
+              paddingLeft: "20px",
+              color: "#d4d4d4",
+              fontSize: "15px",
+              lineHeight: 1.65,
+              display: "grid",
+              gap: "12px",
+            }}
+          >
+            {copy.needsPoints.map((point) => (
+              <li key={point}>{point}</li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="case-section case-container">
         <CaseTitle first={copy.personasTitle[0]} second={copy.personasTitle[1]} />
-        <div
-          style={{
-            display: "grid",
-            gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))",
-            gap: "32px",
-            marginTop: "32px",
-          }}
-        >
+        <div style={{ display: "grid", gap: "40px", marginTop: "32px" }}>
           {copy.personas.map((persona) => (
             <article
               key={persona.name}
               style={{
-                display: "flex",
-                alignItems: "center",
-                gap: "18px",
-                padding: "12px 0",
+                display: "grid",
+                gridTemplateColumns: "240px 1fr",
+                gap: "32px",
+                alignItems: "start",
               }}
             >
-              <img
-                src={asset(persona.image)}
-                alt={persona.name}
+              <div
                 style={{
-                  width: "84px",
-                  height: "84px",
-                  flexShrink: 0,
-                  objectFit: "cover",
-                  borderRadius: "12px",
+                  backgroundColor: "rgba(192, 132, 252, 0.14)",
+                  borderRadius: "14px",
+                  padding: "20px",
                 }}
-              />
-              <div>
-                <p style={{ color: "#c084fc", fontSize: "12px", margin: "0 0 4px" }}>{persona.role}</p>
-                <h3 style={{ margin: "0 0 6px", fontSize: "18px" }}>{persona.name}</h3>
-                <p style={{ color: "#b3b3b3", margin: 0, fontSize: "14px", lineHeight: 1.45 }}>
-                  {persona.bio}
+              >
+                <img
+                  src={asset(persona.image)}
+                  alt={persona.name}
+                  style={{
+                    width: "88px",
+                    height: "88px",
+                    objectFit: "cover",
+                    borderRadius: "12px",
+                    marginBottom: "14px",
+                  }}
+                />
+                <h3 style={{ margin: "0 0 8px", fontSize: "22px" }}>{persona.name}</h3>
+                <p style={{ margin: "0 0 14px", fontSize: "14px", lineHeight: 1.45, color: "#f5f5f5" }}>
+                  {persona.quote}
                 </p>
+                <ul
+                  style={{
+                    margin: 0,
+                    paddingLeft: "16px",
+                    color: "#d4d4d4",
+                    fontSize: "13px",
+                    lineHeight: 1.5,
+                    display: "grid",
+                    gap: "8px",
+                  }}
+                >
+                  {persona.meta.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              </div>
+
+              <div style={{ display: "grid", gap: "20px", paddingTop: "8px" }}>
+                <div>
+                  <h4 style={{ margin: "0 0 8px", fontSize: "16px", color: "#c084fc" }}>
+                    {language === "ES" ? "Frustraciones" : "Frustrations"}
+                  </h4>
+                  <ul
+                    style={{
+                      margin: 0,
+                      paddingLeft: "18px",
+                      color: "#e5e5e5",
+                      fontSize: "14px",
+                      lineHeight: 1.55,
+                      display: "grid",
+                      gap: "4px",
+                    }}
+                  >
+                    {persona.frustrations.map((item) => (
+                      <li key={item}>{item}</li>
+                    ))}
+                  </ul>
+                </div>
+
+                <div>
+                  <h4 style={{ margin: "0 0 8px", fontSize: "16px", color: "#c084fc" }}>
+                    {language === "ES" ? "Objetivos" : "Goals"}
+                  </h4>
+                  <ul
+                    style={{
+                      margin: 0,
+                      paddingLeft: "18px",
+                      color: "#e5e5e5",
+                      fontSize: "14px",
+                      lineHeight: 1.55,
+                      display: "grid",
+                      gap: "4px",
+                    }}
+                  >
+                    {persona.goals.map((item) => (
+                      <li key={item}>{item}</li>
+                    ))}
+                  </ul>
+                </div>
               </div>
             </article>
           ))}
@@ -357,17 +507,30 @@ export default function AppDocentesCase() {
       </section>
 
       <section className="case-section case-container">
-        <div className="case-heading-row">
-          <CaseTitle first={copy.wireframesTitle[0]} second={copy.wireframesTitle[1]} />
-          <p>{copy.wireframesIntro}</p>
+        <CaseTitle first={copy.architectureTitle[0]} second={copy.architectureTitle[1]} />
+        <div style={{ marginTop: "28px" }}>
+          <img
+            src={asset(copy.architectureImage)}
+            alt={copy.architectureTitle[1]}
+            style={{
+              width: "100%",
+              maxHeight: "620px",
+              objectFit: "contain",
+              borderRadius: "12px",
+            }}
+          />
         </div>
+      </section>
+
+      <section className="case-section case-container">
+        <CaseTitle first={copy.wireframesTitle[0]} second={copy.wireframesTitle[1]} />
         <div
           style={{
             display: "grid",
-            gridTemplateColumns: "repeat(auto-fit, minmax(160px, 1fr))",
-            gap: "16px",
-            maxWidth: "920px",
-            margin: "36px auto 0",
+            gridTemplateColumns: "repeat(4, minmax(0, 1fr))",
+            gap: "10px",
+            maxWidth: "780px",
+            margin: "32px auto 0",
             alignItems: "start",
           }}
         >
@@ -378,9 +541,9 @@ export default function AppDocentesCase() {
               alt=""
               style={{
                 width: "100%",
-                maxHeight: "420px",
+                maxHeight: "400px",
                 objectFit: "contain",
-                borderRadius: "12px",
+                borderRadius: "10px",
               }}
             />
           ))}
