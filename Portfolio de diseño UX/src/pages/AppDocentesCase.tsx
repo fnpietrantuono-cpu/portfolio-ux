@@ -334,4 +334,77 @@ export default function AppDocentesCase() {
         </div>
       </section>
 
-      <section className="case-section case
+      <section className="case-section case-container">
+        <CaseTitle first={copy.projectTitle[0]} second={copy.projectTitle[1]} />
+        <div className="case-facts">
+          {copy.facts.map(([title, description]) => (
+            <article key={title}>
+              <span />
+              <h3>{title}</h3>
+              <p>{description}</p>
+            </article>
+          ))}
+        </div>
+
+        <div
+          className="case-feature case-feature-need"
+          style={{ alignItems: "center", gap: "48px", marginTop: "56px" }}
+        >
+          <div className="case-need-visual" style={{ textAlign: "center" }}>
+            <img
+              className="case-composite case-composite-need"
+              src={asset("partida.png")}
+              alt="Pantalla partida de la app docentes"
+              style={{ maxHeight: "480px", width: "auto", maxWidth: "100%", objectFit: "contain" }}
+            />
+          </div>
+          <div className="case-need-copy">
+            <h3>{copy.needTitle}</h3>
+            <p>{copy.need}</p>
+          </div>
+        </div>
+      </section>
+
+      <section className="case-section case-container">
+        <div className="case-heading-row">
+          <CaseTitle first={copy.researchTitle[0]} second={copy.researchTitle[1]} />
+          <p>{copy.researchIntro}</p>
+        </div>
+        <div className="case-results">
+          {copy.results.map(([percentage, label], idx) => (
+            <article key={idx}>
+              <div
+                className="result-ring"
+                style={{ ["--value" as string]: parseInt(percentage, 10) }}
+              >
+                <span>{percentage}</span>
+              </div>
+              <p>{label}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="case-section case-container">
+        <div className="case-heading-row">
+          <CaseTitle first={copy.needsTitle[0]} second={copy.needsTitle[1]} />
+          <ul
+            style={{
+              margin: 0,
+              paddingLeft: "20px",
+              color: "#d4d4d4",
+              fontSize: "15px",
+              lineHeight: 1.65,
+              display: "grid",
+              gap: "12px",
+            }}
+          >
+            {copy.needsPoints.map((point) => (
+              <li key={point}>{point}</li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="case-section case-container">
+        <CaseTitle first={copy.personasTitle[0]} second={copy.personas
