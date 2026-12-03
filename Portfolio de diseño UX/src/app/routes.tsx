@@ -22,34 +22,8 @@ export const router = createBrowserRouter([
     Component: AsistenteIaCase,
   },
   {
-    path: "*",
-    Component: Home,
-  },
-]);
-
-
-
-import { createBrowserRouter } from "react-router";
-import Home from "../App";
-import AlmundoCase from "../pages/AlmundoCase";
-import AsistenteIaCase from "../pages/AsistenteIaCase";
-
-export const router = createBrowserRouter([
-  {
-    path: "/",
-    Component: Home,
-  },
-  {
-    path: "/almundo",
-    Component: AlmundoCase,
-  },
-  {
-    path: "/asistente-ia",
-    Component: AsistenteIaCase,
-  },
-  {
     path: "/webcampus",
-    Component: AsistenteIaCase,
+    Component: AppDocentesCase,
   },
   {
     path: "*",
