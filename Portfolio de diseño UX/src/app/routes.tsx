@@ -1,8 +1,7 @@
-
 import { createBrowserRouter } from "react-router";
 import App from "./App";
 import AlmundoCase from "../pages/AlmundoCase";
-import AsistentelaCase from "../pages/AsistentelaCase";
+import AsistenteIaCase from "../pages/AsistenteIaCase";
 import AppDocentesCase from "../pages/AppDocentesCase";
 
 export const router = createBrowserRouter([
@@ -20,7 +19,7 @@ export const router = createBrowserRouter([
   },
   {
     path: "/asistente-ia",
-    Component: AsistentelaCase,
+    Component: AsistenteIaCase,
   },
   {
     path: "/webcampus",
