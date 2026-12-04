@@ -529,6 +529,8 @@ img {
 
 /* ---------- CONTACTO ---------- */
 
+/* ---------- CONTACTO ---------- */
+
 .contact-section {
   padding: 80px 0;
   background: #000000;
@@ -536,32 +538,35 @@ img {
 
 .contact-inner {
   display: grid;
-  grid-template-columns: 1fr 1.2fr;
-  gap: 64px;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: 68px;
 }
 
 .contact-section .section-title {
-  margin-left: 14px;
+  margin-left: 0;
 }
 
 .contact-section .section-title em {
-  margin-left: 149px;
+  margin-left: 0;
+  text-align: right;
 }
 
 .contact-copy {
-  padding-top: 1px;
+  padding-top: 2px;
 }
 
 .contact-copy > p {
   margin: 0;
+  max-width: 540px;
   width: 100%;
   font-size: 15px;
-  line-height: 1.25;
+  line-height: 1.5;
 }
 
 .contact-copy .button-row {
   gap: 16px;
-  margin-top: 39px;
+  margin-top: 32px;
 }
 
 .contact-copy .button-primary {
@@ -570,12 +575,6 @@ img {
 
 .contact-copy .button-secondary {
   width: auto;
-}
-
-.work-section .section-title em,
-.specialties-section .section-title em {
-  margin-left: 0;
-  text-align: right;
 }
 
 /* ---------- MOBILE ---------- */
