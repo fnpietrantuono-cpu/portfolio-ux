@@ -314,8 +314,8 @@ function CaseTitle({ first, second }: { first: string; second?: string }) {
 }
 
 /**
- * Recorta el margen transparente de un PNG al cargarlo,
- * así todos los celulares quedan del mismo tamaño.
+- Recorta el margen transparente de un PNG al cargarlo,
+- así todos los celulares quedan del mismo tamaño.
  */
 function CroppedImage({ src, maxWidth = 240 }: { src: string; maxWidth?: number }) {
   const [url, setUrl] = useState<string | null>(null);
@@ -491,14 +491,14 @@ export default function AppDocentesCase() {
 
       <section className="case-section case-container">
         <CaseTitle first={copy.personasTitle[0]} second={copy.personasTitle[1]} />
-        <div style={{ display: "grid", gap: "40px", marginTop: "32px" }}>
+        <div style={{ display: "grid", gap: "36px", marginTop: "32px" }}>
           {copy.personas.map((persona) => (
             <article
               key={persona.name}
               style={{
                 display: "grid",
-                gridTemplateColumns: "240px 1fr",
-                gap: "32px",
+                gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))",
+                gap: "28px",
                 alignItems: "start",
               }}
             >
@@ -521,7 +521,14 @@ export default function AppDocentesCase() {
                   }}
                 />
                 <h3 style={{ margin: "0 0 8px", fontSize: "22px" }}>{persona.name}</h3>
-                <p style={{ margin: "0 0 14px", fontSize: "14px", lineHeight: 1.45, color: "#f5f5f5" }}>
+                <p
+                  style={{
+                    margin: "0 0 14px",
+                    fontSize: "14px",
+                    lineHeight: 1.45,
+                    color: "#f5f5f5",
+                  }}
+                >
                   {persona.quote}
                 </p>
                 <ul
@@ -633,9 +640,9 @@ export default function AppDocentesCase() {
             key={block.title}
             style={{
               display: "grid",
-              gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))",
+              gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))",
               alignItems: "center",
-              gap: "48px",
+              gap: "36px",
               marginTop: "48px",
             }}
           >
