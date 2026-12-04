@@ -1,13 +1,14 @@
+
 import { createBrowserRouter } from "react-router";
-import Home from "../App";
+import App from "./App";
 import AlmundoCase from "../pages/AlmundoCase";
-import AsistenteIaCase from "../pages/AsistenteIaCase";
+import AsistentelaCase from "../pages/AsistentelaCase";
 import AppDocentesCase from "../pages/AppDocentesCase";
 
 export const router = createBrowserRouter([
   {
     path: "/",
-    Component: Home,
+    Component: App,
   },
   {
     path: "/app-docentes",
@@ -19,7 +20,7 @@ export const router = createBrowserRouter([
   },
   {
     path: "/asistente-ia",
-    Component: AsistenteIaCase,
+    Component: AsistentelaCase,
   },
   {
     path: "/webcampus",
@@ -27,6 +28,6 @@ export const router = createBrowserRouter([
   },
   {
     path: "*",
-    Component: Home,
+    Component: App,
   },
 ]);
