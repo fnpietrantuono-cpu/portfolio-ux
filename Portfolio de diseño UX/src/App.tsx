@@ -94,16 +94,35 @@ export const content = {
       contact: "Contact",
       label: "Main navigation",
     },
-    hero: {
-      eyebrow: "Hi, I'm Florencia Pietrantuono",
-      title: "PRODUCT & UX/UI",
-      subtitle: "designer",
-      description:
-        "I design websites, apps, and digital products, drawing on research, metrics, and artificial intelligence.",
-      cv: "Download my CV",
-      cvFile: "/assets/Florpietrantuono-cv-en.pdf",
-      linkedin: "View my LinkedIn",
-    },
+   <div className="hero-inner page-width" id="inicio">
+          <div className="hero-copy">
+            <p className="hero-eyebrow">{copy.hero.eyebrow}</p>
+
+            <div className="hero-heading">
+              <h1 className="hero-title">{copy.hero.title}</h1>
+              <p className="hero-subtitle">{copy.hero.subtitle}</p>
+            </div>
+
+            <p className="hero-description">{copy.hero.description}</p>
+
+            <div className="hero-actions">
+              <a className="button button-primary" href={copy.hero.cvFile} download>
+                {copy.hero.cv} <Arrow dark />
+              </a>
+              <a
+                className="button button-secondary"
+                href="https://www.linkedin.com/in/florenciapietrantuono/"
+                target="_blank"
+                rel="noreferrer"
+              >
+                {copy.hero.linkedin} <Arrow />
+              </a>
+            </div>
+          </div>
+
+          <img className="profile" src="/assets/6d17e.png" alt="Florencia Pietrantuono" />
+        </div>
+      </section>
     workTitle: ["MY FEATURED", "work"],
     projects: [
       {
