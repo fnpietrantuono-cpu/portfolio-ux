@@ -94,35 +94,16 @@ export const content = {
       contact: "Contact",
       label: "Main navigation",
     },
-   <div className="hero-inner page-width" id="inicio">
-          <div className="hero-copy">
-            <p className="hero-eyebrow">{copy.hero.eyebrow}</p>
-
-            <div className="hero-heading">
-              <h1 className="hero-title">{copy.hero.title}</h1>
-              <p className="hero-subtitle">{copy.hero.subtitle}</p>
-            </div>
-
-            <p className="hero-description">{copy.hero.description}</p>
-
-            <div className="hero-actions">
-              <a className="button button-primary" href={copy.hero.cvFile} download>
-                {copy.hero.cv} <Arrow dark />
-              </a>
-              <a
-                className="button button-secondary"
-                href="https://www.linkedin.com/in/florenciapietrantuono/"
-                target="_blank"
-                rel="noreferrer"
-              >
-                {copy.hero.linkedin} <Arrow />
-              </a>
-            </div>
-          </div>
-
-          <img className="profile" src="/assets/6d17e.png" alt="Florencia Pietrantuono" />
-        </div>
-      </section>
+    hero: {
+      eyebrow: "Hi, I'm Florencia Pietrantuono",
+      title: "PRODUCT & UX/UI",
+      subtitle: "designer",
+      description:
+        "I design websites, apps, and digital products, drawing on research, metrics, and artificial intelligence.",
+      cv: "Download my CV",
+      cvFile: "/assets/Florpietrantuono-cv-en.pdf",
+      linkedin: "View my LinkedIn",
+    },
     workTitle: ["MY FEATURED", "work"],
     projects: [
       {
@@ -276,73 +257,17 @@ export default function App() {
         </header>
 
         <div className="hero-inner page-width" id="inicio">
-          <div
-            className="hero-copy"
-            style={{
-              width: "fit-content",
-              maxWidth: "100%",
-              fontFamily: "'Schibsted Grotesk', sans-serif",
-            }}
-          >
-            <p
-              className="hero-eyebrow"
-              style={{
-                fontSize: "18px",
-                fontWeight: 400,
-                color: "#FFFFFF",
-                textAlign: "left",
-                letterSpacing: "normal",
-                wordSpacing: "normal",
-                margin: 0,
-                transform: "translateY(-16px)",
-              }}
-            >
-              {copy.hero.eyebrow}
-            </p>
-            <div
-              style={{
-                width: "64px",
-                height: "2px",
-                backgroundColor: "#FFFFFF",
-                margin: "14px 0 20px auto",
-              }}
-            />
-            <h1
-              className="hero-title"
-              style={{
-                fontSize: "38px",
-                fontWeight: 700,
-                lineHeight: 1.05,
-                color: "#FFFFFF",
-                textTransform: "uppercase",
-                margin: 0,
-              }}
-            >
-              {copy.hero.title}
-            </h1>
-            <p
-              className="hero-subtitle"
-              style={{
-                fontSize: "36px",
-                fontStyle: "italic",
-                fontWeight: 400,
-                lineHeight: 1.1,
-                color: "#C084FC",
-                textAlign: "right",
-                margin: "4px 0 36px 0",
-              }}
-            >
-              {copy.hero.subtitle}
-            </p>
-            <div
-              className="hero-actions"
-              style={{
-                display: "flex",
-                width: "100%",
-                gap: "16px",
-                justifyContent: "flex-end",
-              }}
-            >
+          <div className="hero-copy">
+            <p className="hero-eyebrow">{copy.hero.eyebrow}</p>
+
+            <div className="hero-heading">
+              <h1 className="hero-title">{copy.hero.title}</h1>
+              <p className="hero-subtitle">{copy.hero.subtitle}</p>
+            </div>
+
+            <p className="hero-description">{copy.hero.description}</p>
+
+            <div className="hero-actions">
               <a className="button button-primary" href={copy.hero.cvFile} download>
                 {copy.hero.cv} <Arrow dark />
               </a>
@@ -356,6 +281,7 @@ export default function App() {
               </a>
             </div>
           </div>
+
           <img className="profile" src="/assets/6d17e.png" alt="Florencia Pietrantuono" />
         </div>
       </section>
