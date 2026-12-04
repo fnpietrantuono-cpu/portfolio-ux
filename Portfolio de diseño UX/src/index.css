@@ -63,8 +63,7 @@ img {
 
 .hero .page-width {
   width: min(1140px, calc(100% - 48px));
-} 
-
+}
 
 .site-header {
   position: fixed;
@@ -194,18 +193,76 @@ img {
   display: grid;
   height: calc(100% - 84px);
   margin-top: 84px;
-  grid-template-columns: minmax(0, 1fr) minmax(360px, 460px);
+  grid-template-columns: minmax(0, 1.15fr) minmax(340px, 460px);
   align-items: end;
   gap: 32px;
 }
 
 .hero-copy {
   z-index: 2;
-  width: 480px;
-  max-width: 100%;
+  width: 100%;
+  max-width: 580px;
   min-width: 0;
   align-self: center;
   justify-self: start;
+}
+
+.hero-eyebrow {
+  margin: 0 0 28px;
+  font-family: "Schibsted Grotesk", sans-serif;
+  font-size: 24px;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.2;
+  color: #ffffff;
+  text-align: left;
+}
+
+.hero-heading {
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 0 32px;
+}
+
+.hero-title {
+  margin: 0;
+  font-family: "Instrument Sans", "Schibsted Grotesk", sans-serif;
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1.02;
+  letter-spacing: -0.01em;
+  color: #ffffff;
+  text-transform: uppercase;
+  text-align: left;
+}
+
+.hero-subtitle {
+  margin: 2px 0 0;
+  font-family: "Schibsted Grotesk", sans-serif;
+  font-size: 50px;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.05;
+  color: var(--lilac);
+  text-align: right;
+}
+
+.hero-description {
+  margin: 0 0 32px;
+  max-width: 510px;
+  font-family: "Instrument Sans", "Schibsted Grotesk", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.45;
+  color: #e5e5e5;
+  text-align: left;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 16px;
 }
 
 .button-row {
@@ -274,26 +331,31 @@ img {
 .profile {
   z-index: 1;
   width: 100%;
-  max-width: 460px;
-  max-height: 460px;
+  max-width: 470px;
+  max-height: 520px;
   justify-self: end;
   object-fit: contain;
   pointer-events: none;
 }
 
-.hero .button-row {
-  justify-content: center;
-  margin-top: 40px;
-}
-
-.hero .button {
-  min-width: 0;
-  padding: 10px 22px;
+.hero-actions .button {
+  min-width: 210px;
+  height: 44px;
+  padding: 0 24px;
+  font-family: "Instrument Sans", sans-serif;
   font-size: 13px;
+  font-weight: 500;
 }
 
-.hero .button-secondary {
-  border-color: #525252;
+.hero-actions .button-secondary {
+  border: 1px solid rgba(192, 132, 252, 0.55);
+  background: transparent;
+  color: #d8b4fe;
+}
+
+.hero-actions .button-secondary:hover {
+  border-color: #c084fc;
+  background: rgba(192, 132, 252, 0.12);
   color: #ffffff;
 }
 
@@ -499,12 +561,6 @@ img {
   text-align: right;
 }
 
-.hero .button-secondary:hover {
-  border-color: #c084fc;
-  background: rgba(192, 132, 252, 0.12);
-  color: #c084fc;
-}
-
 @media (max-width: 768px) {
   .page-width,
   .hero .page-width {
@@ -582,28 +638,41 @@ img {
   .hero-copy {
     position: static;
     width: 100% !important;
+    max-width: 100%;
     margin: 0;
     transform: none;
   }
 
   .hero-eyebrow {
-    font-size: 15px;
+    margin-bottom: 16px;
+    font-size: 18px;
     text-align: center;
     transform: none;
   }
 
+  .hero-heading {
+    width: 100%;
+    margin: 0 auto 20px;
+  }
+
   .hero-title {
     margin: 0;
-    font-size: 30px;
+    font-size: 32px;
     text-align: center;
     transform: none;
   }
 
   .hero-subtitle {
-    margin: 4px 0 24px;
-    font-size: 28px;
+    margin: 4px 0 0;
+    font-size: 30px;
     text-align: center;
     transform: none;
+  }
+
+  .hero-description {
+    margin: 0 auto 24px;
+    font-size: 15px;
+    text-align: center;
   }
 
   .hero-actions,
@@ -618,13 +687,14 @@ img {
     transform: none;
   }
 
-  .hero .button,
+  .hero-actions .button,
   .contact-copy .button,
   .contact-copy .button-primary,
   .contact-copy .button-secondary {
     width: 100%;
     max-width: 100%;
     min-width: 0;
+    height: auto;
     padding: 14px 24px;
   }
 
@@ -821,37 +891,5 @@ img {
   .tool-pill img {
     width: 15px;
     height: 15px;
-  }
-}
-
-@keyframes tools-scroll {
-  0% {
-    transform: translateX(0);
-  }
-  100% {
-    transform: translateX(-50%);
-  }
-}
-
-@media (max-width: 768px) {
-  .tools-marquee-section {
-    padding: 12px 0 16px;
-  }
-
-  .tools-track {
-    gap: 8px;
-    animation-duration: 22s;
-  }
-
-  .tool-pill {
-    height: 34px;
-    padding: 0 14px;
-    font-size: 12px;
-    gap: 7px;
-  }
-
-  .tool-pill img {
-    width: 16px;
-    height: 16px;
   }
 }
