@@ -189,7 +189,7 @@ img {
   outline: none;
 }
 
-/* ---------- HERO ---------- */
+/* ---------- HERO (desktop) ---------- */
 
 .hero-inner {
   display: grid;
@@ -631,12 +631,105 @@ img {
     top: 45px;
   }
 
+  /* ----- HERO MOBILE: foto arriba, texto a la izquierda, botones en fila ----- */
+
   .hero {
     height: auto;
     min-height: 0;
   }
 
-  .hero-inner,
+  .hero .hero-inner {
+    display: flex;
+    flex-direction: column-reverse; /* la foto pasa arriba */
+    align-items: stretch;
+    gap: 28px;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    margin: 72px 0 0;
+    padding: 32px 20px 48px;
+  }
+
+  .hero .profile {
+    display: block;
+    align-self: center;
+    position: static;
+    width: 70%;
+    max-width: 280px;
+    min-width: 0;
+    height: auto;
+    margin: 0 auto;
+    transform: none;
+  }
+
+  .hero-copy {
+    position: static;
+    width: 100% !important;
+    max-width: 100%;
+    margin: 0;
+    text-align: left;
+    transform: none;
+  }
+
+  .hero-eyebrow {
+    margin: 0 0 12px;
+    font-size: 18px;
+    text-align: left;
+  }
+
+  /* El bloque mide lo que mide el título, así el subtítulo
+     termina justo donde termina "UX UI", igual que en desktop */
+  .hero-heading {
+    width: fit-content;
+    max-width: 100%;
+    margin: 0 0 20px;
+  }
+
+  .hero-title {
+    margin: 0;
+    font-size: clamp(24px, 7.6vw, 40px);
+    white-space: nowrap;
+    text-align: left;
+  }
+
+  .hero-subtitle {
+    margin: 2px 0 0;
+    font-size: clamp(22px, 7.2vw, 38px);
+    text-align: right;
+  }
+
+  .hero-description {
+    width: 100%;
+    min-width: 0;
+    margin: 0 0 24px;
+    font-size: 15px;
+    line-height: 1.5;
+    text-align: left;
+  }
+
+  /* Los dos botones, uno al lado del otro */
+  .hero-actions {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+  }
+
+  .hero-actions .button {
+    flex: 1;
+    width: auto;
+    min-width: 0;
+    height: 44px;
+    padding: 0 12px;
+    font-size: 13px;
+    white-space: nowrap;
+  }
+
+  /* ----- RESTO DE SECCIONES (sin cambios) ----- */
+
   .project-grid,
   .specialty,
   .contact-inner {
@@ -646,58 +739,6 @@ img {
     gap: 24px;
   }
 
-  .hero-inner {
-    height: auto;
-    min-height: 0;
-    margin: 72px 0 0;
-    padding: 48px 20px 0;
-    align-items: center;
-  }
-
-  .hero-copy {
-    position: static;
-    width: 100% !important;
-    max-width: 100%;
-    margin: 0;
-    transform: none;
-  }
-
-  .hero-eyebrow {
-    margin-bottom: 16px;
-    font-size: 18px;
-    text-align: center;
-    transform: none;
-  }
-
-  .hero-heading {
-    width: 100%;
-    margin: 0 auto 20px;
-  }
-
-  .hero-title {
-    margin: 0;
-    font-size: 32px;
-    text-align: center;
-    white-space: normal;
-    transform: none;
-  }
-
-  .hero-subtitle {
-    margin: 4px 0 0;
-    font-size: 30px;
-    text-align: center;
-    transform: none;
-  }
-
-  .hero-description {
-    width: 100%;
-    min-width: 0;
-    margin: 0 auto 24px;
-    font-size: 15px;
-    text-align: center;
-  }
-
-  .hero-actions,
   .button-row {
     display: flex;
     width: 100%;
@@ -710,7 +751,6 @@ img {
     transform: none;
   }
 
-  .hero-actions .button,
   .contact-copy .button,
   .contact-copy .button-primary,
   .contact-copy .button-secondary {
@@ -722,7 +762,6 @@ img {
     padding: 14px 24px;
   }
 
-  .profile,
   .project-card .project-image img {
     position: static;
     width: 80%;
@@ -732,10 +771,6 @@ img {
     margin: 16px auto 0;
     object-fit: contain;
     transform: none;
-  }
-
-  .profile {
-    align-self: center;
   }
 
   .project-card .project-image {
