@@ -55,15 +55,16 @@ img {
 }
 
 .hero {
-  height: min(620px, 100vh);
-  min-height: 540px;
+  height: min(680px, 100vh);
+  min-height: 600px;
   overflow: hidden;
   background: #000000;
 }
 
 .hero .page-width {
   width: min(1140px, calc(100% - 48px));
-}
+} 
+
 
 .site-header {
   position: fixed;
